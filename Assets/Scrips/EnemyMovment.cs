@@ -1,0 +1,46 @@
+using UnityEngine;
+
+public class EnemyMovment : MonoBehaviour
+{
+    [Header("References")]
+    [SerializeField] private Rigidbody2D rb;//en rigidbody :-D
+    
+    [Header("Attributes")]
+    [SerializeField] private float MoveSpeed = 2f;//hastighet
+
+    private Transform target;
+    private int pathIndex = 0;
+    
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        target = LevelManager.main.path[pathIndex];
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if(Vector2.Distance(target.position, transform.position) <= 0.1f)
+        {
+            pathIndex++;//tar den till nästa position i pathen
+
+            if (pathIndex == LevelManager.main.path.Length)
+            {
+                EnemySpawner.onEnemyDestroy.Invoke();
+                Destroy(gameObject);
+                return;//mördar fienden när den kommer till basen
+            }
+            else
+            {
+                target = LevelManager.main.path[pathIndex];
+            }
+        }
+    }
+
+    private void FixedUpdate()
+    {
+        Vector2 direction = (target.position - transform.position).normalized;
+
+        rb.linearVelocity = direction * MoveSpeed;
+    }
+}
