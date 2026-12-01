@@ -31,9 +31,11 @@ public class rocket : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D other)
     {
         Collider2D[] colliders = Physics2D.OverlapCircleAll(transform.position, HeEfect, Enemy);
-        print(colliders.ToString());
         foreach (Collider2D collider in colliders)
         {
+
+
+            print(collider.name);
             collider.gameObject.GetComponent<Health>().TakeDamage(HeDamage);//hands over the damage to the health script
         }
         Destroy(gameObject);//rocket no more when it hits enemy

@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2421961444112507291}
   - component: {fileID: 8552485591650363311}
   - component: {fileID: 7302186334509837806}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: HE shell
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -103,9 +103,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   rb: {fileID: 7302186334509837806}
-  rocketSpeed: 3
+  rocketSpeed: 5
   HeEfect: 2.5
   HeDamage: 2
+  Enemy:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!61 &8552485591650363311
 BoxCollider2D:
   m_ObjectHideFlags: 0

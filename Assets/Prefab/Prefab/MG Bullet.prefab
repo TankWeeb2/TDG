@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 311231634605554202}
   - component: {fileID: 8602011438094981531}
   m_Layer: 7
-  m_Name: truck bullet
+  m_Name: MG Bullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
