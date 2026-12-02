@@ -5,6 +5,8 @@ public class LevelManager : MonoBehaviour
     public static LevelManager main;
     public Transform StartPoint;
     public Transform[] path;//dessa publics är för enemy path finding
+     public Transform unitStartPoint;
+    public Transform[] unitpath;//dessa publics är för unit path finding
 
     public int pengar;
     private void Awake()
@@ -14,7 +16,7 @@ public class LevelManager : MonoBehaviour
 
     private void Start()
     {
-        pengar = 150;
+        pengar = 100;
     }
 
     public void ÖkaPengar(int amount)

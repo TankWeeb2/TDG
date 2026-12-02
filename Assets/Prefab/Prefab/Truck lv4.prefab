@@ -166,7 +166,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 4
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 0.22309242, g: 0.3018868, b: 0.22309242, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -310,6 +310,7 @@ GameObject:
   - component: {fileID: 2525996463072563532}
   - component: {fileID: 2882597280728312352}
   - component: {fileID: 1370665782035049102}
+  - component: {fileID: 1086990602230583971}
   m_Layer: 0
   m_Name: Truck lv4
   m_TagString: Vehicle
@@ -449,6 +450,20 @@ MonoBehaviour:
   targetingRange: 4
   roationSpeed: 150
   bps: 0.5
+--- !u!114 &1086990602230583971
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3456317011123629995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5182eaa54c6853546a9a0fbeee99061c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rb: {fileID: 2525996463072563532}
+  MoveSpeed: 1.5
 --- !u!1 &3596102286401548146
 GameObject:
   m_ObjectHideFlags: 0

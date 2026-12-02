@@ -6,8 +6,9 @@ public class Plot : MonoBehaviour
     [SerializeField] private SpriteRenderer sr;
     [SerializeField] private Color hoverColor;
     
-    private GameObject tower;
+    private GameObject towerobj;
     private Color startColor;
+    public Turret turret;
 
     private void Start()
     {
@@ -26,7 +27,11 @@ public class Plot : MonoBehaviour
 
     private void OnMouseDown()
     {
-        if (tower != null) return;
+        if (towerobj != null)
+        {
+            turret.OpenUpgradeUI();
+            return;
+        }
 
         Tower towerToBuild = BuildManager.main.getSelectedTower();
 
@@ -37,7 +42,8 @@ public class Plot : MonoBehaviour
         }
 
         LevelManager.main.Spending(towerToBuild.cost);
-        tower = Instantiate(towerToBuild.towerPrefab, transform.position, Quaternion.identity);
+        towerobj = Instantiate(towerToBuild.towerPrefab, transform.position, Quaternion.identity);
+        turret = towerobj.GetComponent<Turret>();
     }
     
 }

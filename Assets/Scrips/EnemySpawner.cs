@@ -82,7 +82,7 @@ public class EnemySpawner : MonoBehaviour
     private void SpawnEnemy()//spawnar fiender
     {
         int index = Random.Range(0, enemyPrefabs.Length);
-        GameObject prefabToSpawn = enemyPrefabs[0];
+        GameObject prefabToSpawn = enemyPrefabs[index];
         Instantiate(prefabToSpawn, LevelManager.main.StartPoint.position, Quaternion.identity) ;
     }
 }

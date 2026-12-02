@@ -18,7 +18,7 @@ public class BuildManager : MonoBehaviour
 
     public Tower getSelectedTower()
     {
-        return towers[selectedTower]; // gonna add a grenadier/canon tower that does splashdamamge/aoe damage if time is not of esance
+        return towers[selectedTower]; // changes what turret is selected
     }
 
     public void SetSelectedTower(int _selectedTower)

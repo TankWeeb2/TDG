@@ -45,5 +45,8 @@ TagManager:
   - name: Game
     uniqueID: 4023873871
     locked: 0
+  - name: UI
+    uniqueID: 2917509633
+    locked: 0
   m_RenderingLayers:
   - Default
