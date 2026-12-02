@@ -99,6 +99,7 @@ GameObject:
   - component: {fileID: 1478045717151296677}
   - component: {fileID: 8218301296907326597}
   - component: {fileID: 5973328695893154867}
+  - component: {fileID: 1400716952263872537}
   m_Layer: 0
   m_Name: Truck lv1
   m_TagString: Vehicle
@@ -209,3 +210,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   rb: {fileID: 8218301296907326597}
   MoveSpeed: 2
+--- !u!111 &1400716952263872537
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5549250536936942282}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_Animation: {fileID: 0}
+  m_Animations: []
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_UpdateMode: 0
+  m_CullingType: 0
