@@ -6,8 +6,6 @@ public class VwFactory : MonoBehaviour
 {
     [Header("References")]
     [SerializeField] public GameObject[] units;
-    [SerializeField] private GameObject upgradeUI;
-    [SerializeField] private Button upgradeButton;
 
     private int level = 1;
     [SerializeField] private float timeSinceLastSpawn = 0f;
@@ -20,7 +18,7 @@ public class VwFactory : MonoBehaviour
     void Update()
     {
         timeSinceLastSpawn += Time.deltaTime;
-        if (timeSinceLastSpawn >= 10f)
+        if (timeSinceLastSpawn >= 1f)
         {
             SpawnUnit();
             timeSinceLastSpawn = 0f;
@@ -30,11 +28,11 @@ public class VwFactory : MonoBehaviour
 
     private void SpawnUnit()
     {
-        if(level == 1)
+        if(level == 2)
         {
             SpawnUnitlv1();
         }
-        if(level == 2)
+        if(level == 1)
         {
             SpawnUnitlv2();
         }
@@ -69,18 +67,5 @@ public class VwFactory : MonoBehaviour
         Instantiate(prefabToSpawn, LevelManager.main.unitStartPoint.position, Quaternion.identity);
     }
 
-    public void OpenUpgradeUI()
-    {
-        upgradeUI.SetActive(true);
-    }
-    public void CloseUpgradeUI()
-    {
-        upgradeUI.SetActive(false);
-    }
-
-    public void OnButtonPress()
-    {
-        if (level < 4) level++;
-        else Debug.Log("Max Level, congrats");
-    }
+    
 }

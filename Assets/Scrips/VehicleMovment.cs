@@ -7,6 +7,7 @@ public class VehicleMovment : MonoBehaviour
 
     [Header("Attributes")]
     [SerializeField] private float MoveSpeed = 2f;//hastighet
+    [SerializeField] private float rotationOffset = -90f;
 
     private Transform target;
     private int pathIndex = 0;
@@ -42,5 +43,11 @@ public class VehicleMovment : MonoBehaviour
         Vector2 direction = (target.position - transform.position).normalized;
 
         rb.linearVelocity = direction * MoveSpeed;
+
+        if (direction.sqrMagnitude > 0f)
+        {
+            float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+            rb.MoveRotation(angle + rotationOffset); ;
+        }
     }
 }

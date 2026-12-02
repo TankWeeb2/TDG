@@ -149,3 +149,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sr: {fileID: 8036987239721948460}
   hoverColor: {r: 0.02745098, g: 0.28235295, b: 0.13333334, a: 1}
+  turret: {fileID: 0}
+  factory: {fileID: 0}

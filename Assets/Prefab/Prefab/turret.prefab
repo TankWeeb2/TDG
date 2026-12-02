@@ -278,7 +278,7 @@ MonoBehaviour:
   enemyMask:
     serializedVersion: 2
     m_Bits: 64
-  Bullet: {fileID: 3258792196408564223, guid: a8a1e1afb2a5959408c5c495085f83bd, type: 3}
+  Bullet: {fileID: 3258792196408564223, guid: cb12677a1e3d32649815cf8a19a10c72, type: 3}
   firePoint: {fileID: 182190011499577878}
   upgradeUI: {fileID: 5518339941374022347}
   upgradeButton: {fileID: 3523877463299604913}

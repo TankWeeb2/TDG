@@ -9,6 +9,7 @@ public class Plot : MonoBehaviour
     private GameObject towerobj;
     private Color startColor;
     public Turret turret;
+    public VwFactory factory;
 
     private void Start()
     {
@@ -27,11 +28,17 @@ public class Plot : MonoBehaviour
 
     private void OnMouseDown()
     {
+        if(UiManager.main.IsHoveringUI())
+        {
+            return;
+        }
+
         if (towerobj != null)
         {
             turret.OpenUpgradeUI();
             return;
         }
+            
 
         Tower towerToBuild = BuildManager.main.getSelectedTower();
 

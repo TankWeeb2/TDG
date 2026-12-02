@@ -89,4 +89,9 @@ public class Turret : MonoBehaviour
     {
         upgradeUI.SetActive(false);
     }
+
+    public void UogradeTurret()
+    {
+
+    }
 }
