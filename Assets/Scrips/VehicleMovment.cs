@@ -7,7 +7,7 @@ public class VehicleMovment : MonoBehaviour
 
     [Header("Attributes")]
     [SerializeField] private float MoveSpeed = 2f;//hastighet
-    [SerializeField] private float rotationOffset = -90f;
+    [SerializeField] private float rotationOffset = 270f;//fixes rotation
 
     private Transform target;
     private int pathIndex = 0;

@@ -251,7 +251,7 @@ GameObject:
   - component: {fileID: 4590411231395703474}
   - component: {fileID: 5778299095597643035}
   - component: {fileID: -1510491910504487433}
-  - component: {fileID: -4043446553092951143}
+  - component: {fileID: -2526302552671182451}
   m_Layer: 0
   m_Name: Truck lv3
   m_TagString: Vehicle
@@ -371,7 +371,7 @@ MonoBehaviour:
   targetingRange: 3
   roationSpeed: 200
   bps: 2
---- !u!114 &-4043446553092951143
+--- !u!114 &-2526302552671182451
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -385,7 +385,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   rb: {fileID: 5778299095597643035}
   MoveSpeed: 2
-  rotationOffset: 90
+  rotationOffset: 270
 --- !u!1 &7523732837957803531
 GameObject:
   m_ObjectHideFlags: 0

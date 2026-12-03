@@ -9,9 +9,7 @@ public class Turret : MonoBehaviour
     [SerializeField] private LayerMask enemyMask;
     [SerializeField] private GameObject Bullet;
     [SerializeField] private Transform firePoint;
-    [SerializeField] private GameObject upgradeUI;
-    [SerializeField] private Button upgradeButton;
-    
+
     [Header("Attribute")]
     [SerializeField] private float targetingRange = 3f;
     [SerializeField] private float roationSpeed = 5f;
@@ -22,7 +20,7 @@ public class Turret : MonoBehaviour
 
     private void Update()
     {
-        if(target == null)
+        if (target == null)
         {
             FindTarget();
             return;
@@ -30,7 +28,7 @@ public class Turret : MonoBehaviour
 
         RotateTowardsTower();
 
-        if (! CheckTargetIfInRange())
+        if (!CheckTargetIfInRange())
         {
             target = null;
         }
@@ -38,7 +36,7 @@ public class Turret : MonoBehaviour
         {
             TimeUntilFire += Time.deltaTime;
 
-            if( TimeUntilFire >= 1f/bps)
+            if (TimeUntilFire >= 1f / bps)
             {
                 Shoot();
                 TimeUntilFire = 0f;
@@ -57,7 +55,7 @@ public class Turret : MonoBehaviour
     {
         RaycastHit2D[] hits = Physics2D.CircleCastAll(transform.position, targetingRange, (Vector2)transform.position, 0f, enemyMask);
 
-        if (hits.Length > 0 )
+        if (hits.Length > 0)
         {
             target = hits[0].transform;
         }
@@ -81,17 +79,4 @@ public class Turret : MonoBehaviour
         Handles.DrawWireDisc(transform.position, transform.forward, targetingRange);
     }
 
-    public void OpenUpgradeUI()
-    {
-        upgradeUI.SetActive(true);
-    }
-    public void CloseUpgradeUI()
-    {
-        upgradeUI.SetActive(false);
-    }
-
-    public void UogradeTurret()
-    {
-
-    }
 }

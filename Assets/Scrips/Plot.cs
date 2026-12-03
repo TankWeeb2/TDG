@@ -28,14 +28,9 @@ public class Plot : MonoBehaviour
 
     private void OnMouseDown()
     {
-        if(UiManager.main.IsHoveringUI())
-        {
-            return;
-        }
 
         if (towerobj != null)
         {
-            turret.OpenUpgradeUI();
             return;
         }
             
